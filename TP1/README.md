@@ -12,7 +12,7 @@
 
 1. Un conteneur est un espace isolé dans une machine contenant une application et ses dépendances.
 
-2. Il n'y a pas d'OS dans un conteneur. On peut mettre des conteneurs dans des VM et pas l'inverse.
+2. Une VM a son propre OS complet avec son noyau. Un conteneur partage le noyau de la machine hôte, donc il est plus léger et démarre plus vite.
 
 3. Parce que les conteneurs contiennet tout ce dont l'application a besoin pour fonctionner. 
 
